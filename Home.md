@@ -1,4 +1,4 @@
-# NEAT for Godot Wiki!
+# 'NEAT for Godot' Wiki!
 
 ## Build
 ### Production:
