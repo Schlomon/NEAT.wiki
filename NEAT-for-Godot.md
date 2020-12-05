@@ -1,5 +1,3 @@
-# 'NEAT for Godot' Wiki!
-
 ## Build
 ### Production:
 ```sh
